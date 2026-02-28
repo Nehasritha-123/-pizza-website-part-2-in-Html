@@ -1,89 +1,67 @@
-body, html{
-  height:100%;
-  margin:0;
-  font-size:16px;
-  font-family:"Lato", sans-serif;
-  font-weight:400;
-  line-height:15px;
-  color:#944242;
-  background-color:#9bc73d
-}
+<!DOCTYPE html> 
+<html lang="en"> 
 
-.topnav {
-  width:100%;
-  position: fixed;
- overflow: hidden;
-  background-color: #e89c9c;
-}
-.topnav a {
-  
-  color: #1affa3;
-  text-align: center;
-  padding: 24px 26px;
-  text-decoration: none;
-}
-.topnav a:hover{
-  background-color: #7a486a
-}
+<head> 
+  <meta charset="UTF-8"> 
+  <meta http-equiv="X-UA-Compatible"
+    content="IE=edge"> 
+  <meta name="viewport" content= 
+    "width=device-width, initial-scale=1.0"> 
+  <title>Align-Images</title> 
 
-.topnav a.active {
-  background-color: #fff088;
-   color: #1d533e;
-}
+  <style> 
+    * { 
+      margin-left: 7px; 
+      /* box-sizing: border-box; */ 
+    } 
 
-.pimg3{
-  position:relative;
-  opacity:1;
-  background-position:center;
-  background-size:cover;
-  background-repeat:no-repeat;
+    h1 { 
+      text-align: center; 
+      color: green; 
+      font-weight: bolder; 
+    } 
 
-  /*
-    fixed = parallax
-    scroll = normal
-  */
-  background-attachment:fixed;
-}
+    p { 
+      text-align: center; 
+      color: red; 
+      font-size: 20px; 
+      font-weight: bolder; 
+    } 
 
-.pimg1{
-  background-image:url('image1.jpg');
-  min-height:100%;
-}
+    .column { 
+      float: left; 
+      width: 30%; 
+      height: 30%; 
+    } 
+  </style> 
+</head> 
 
-.pimg2{
-  background-image:url('image2.jpg');
-  min-height:400px;
-}
+<body> 
+  <h1> 
+    Hello GeeksForGeeks ! 
+    Images Side by Side 
+  </h1> 
 
-.pimg3{
-  background-image:url('image3.jpg');
-  min-height:400px;
-}
+  <p> 
+    GeeksforGeeks present side-by-side 
+    images with the CSS float property: 
+  </p> 
 
-.section{
-  text-align:center;
-  padding:50px 80px;
-}
+  <div class="column"> 
+    <img src= 
+"https://media.geeksforgeeks.org/wp-content/uploads/20230331171125/qq2.png"
+      style="width: 80%;"> 
+  </div> 
+  <div class="column"> 
+    <img src= 
+"https://media.geeksforgeeks.org/wp-content/uploads/20230331171125/qq2.png"
+      style="width: 80%;"> 
+  </div> 
+  <div class="column"> 
+    <img src= 
+"https://media.geeksforgeeks.org/wp-content/uploads/20230331171125/qq2.png"
+      style="width: 80%;"> 
+  </div> 
+</body> 
 
-.section-dark{
-  background-color:#282e34;
-  color:#9bcbcf;
-}
-
-
-
-.ptext{
-  position:absolute;
-  top:50%;
-  width:100%;
-  text-align:center;
-  font-size:27px;
-  letter-spacing:8px;
-  text-transform:uppercase;
-}
-
-.ptext .border{
-  background-color:transparent;
-  color:#d79dcf;
-  padding:20px;
-}
+</html>
